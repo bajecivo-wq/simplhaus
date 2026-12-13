@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/simplhaus-demo/:path*",
+      "destination": "/:path*"
+    }
+  ]
+}
