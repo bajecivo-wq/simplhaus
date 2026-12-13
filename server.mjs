@@ -5,7 +5,7 @@ import { fileURLToPath } from "node:url";
 import { handleContact } from "./server/contact.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)));
-const PREFIX = "/simplhaus-demo";
+const PREFIX = "/simplhaus";
 const MAX_BODY_BYTES = 20_000;
 const HIDDEN_FROM_STATIC = new Set(["server.mjs", "package.json", "package-lock.json"]);
 
